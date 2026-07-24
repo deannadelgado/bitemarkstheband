@@ -1,279 +1,1063 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
 
-    <meta
-        name="description"
-        content="Bite Marks is a punk band from Tallahassee, Florida."
-    >
+  <meta
+    name="description"
+    content="Bite Marks — all girl/enby queer rock band based in Tallahassee, Florida"
+  >
 
-    <title>Bite Marks | Tallahassee Punks</title>
+  <title>Bite Marks</title>
 
-    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- TOP NAVIGATION -->
-    <header class="site-header">
+  <!-- Loading screen -->
+  <div class="loading-screen" id="loading-screen">
+    <img
+      src="bite-marks-logo.JPG"
+      alt="Bite Marks"
+      class="loading-logo"
+    >
+  </div>
 
-        <a class="header-logo-link" href="#home">
-            <img
-                class="header-logo"
-                src="bite-marks-logo.JPG"
-                alt="Bite Marks"
-            >
+
+  <!-- Mobile header -->
+  <header class="mobile-header">
+    <a href="#top" class="mobile-brand">
+      bite marks
+    </a>
+
+    <button
+      class="mobile-menu-button"
+      id="mobile-menu-button"
+      type="button"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="mobile-navigation"
+    >
+      menu
+    </button>
+  </header>
+
+
+  <!-- Mobile navigation -->
+  <nav
+    class="mobile-navigation"
+    id="mobile-navigation"
+    aria-label="Mobile navigation"
+  >
+    <a href="#top">home</a>
+    <a href="#shows">shows</a>
+    <a href="#music">music</a>
+    <a href="#merch">merch</a>
+    <a href="#about">about</a>
+    <a href="#archive">archive</a>
+  </nav>
+
+
+  <div class="site-shell" id="top">
+
+    <!-- Fixed Tumblr-style sidebar -->
+    <aside class="sidebar">
+
+      <a href="#top" class="sidebar-logo-link">
+        <img
+          src="bite-marks-logo.JPG"
+          alt="Bite Marks logo"
+          class="sidebar-logo"
+        >
+      </a>
+
+      <div class="sidebar-description">
+        <p>all girl/enby queer rock band</p>
+        <p>tallahassee florida</p>
+      </div>
+
+      <div class="sidebar-stats" aria-label="Blog statistics">
+        <span>12 posts</span>
+        <span>23 following</span>
+      </div>
+
+      <nav class="sidebar-navigation" aria-label="Main navigation">
+        <a href="#top">home</a>
+        <a href="#shows">shows</a>
+        <a href="#music">music</a>
+        <a href="#merch">merch</a>
+        <a href="#about">about</a>
+        <a href="#archive">archive</a>
+      </nav>
+
+      <div class="sidebar-socials">
+        <a
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          instagram
         </a>
 
-        <button
-            class="menu-button"
-            id="menuButton"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-        >
-            ☰
-        </button>
+        <span class="coming-soon-link">spotify soon</span>
+        <span class="coming-soon-link">youtube soon</span>
+      </div>
 
-        <nav class="navigation" id="navigation">
-            <a href="#home">Home</a>
-            <a href="#shows">Shows</a>
-            <a href="#music">Music</a>
-            <a href="#merch">Merch</a>
-            <a href="#about">About</a>
+      <div class="sidebar-contact">
+        <a href="mailto:bitemarkstheband@gmail.com">
+          bitemarkstheband@gmail.com
+        </a>
+      </div>
 
-            <a
-                href="https://www.instagram.com/bitemarkstheband/?hl=en"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Instagram
+      <p class="theme-credit">
+        theme by bite marks
+      </p>
+
+    </aside>
+
+
+    <!-- Main Tumblr feed -->
+    <main class="feed">
+
+      <!-- Intro post -->
+      <article class="post text-post pinned-post" id="about">
+
+        <div class="post-header">
+          <span class="blog-name">bitemarks</span>
+          <span class="pinned-label">pinned post</span>
+        </div>
+
+        <div class="text-post-content">
+          <h1>bite marks</h1>
+
+          <p>
+            all girl/enby queer rock band based in north florida
+          </p>
+
+          <p>
+            for inquiries
+            <a href="mailto:bitemarkstheband@gmail.com">
+              bitemarkstheband@gmail.com
             </a>
-        </nav>
+          </p>
+        </div>
 
-    </header>
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#bitemarks</a>
+            <a href="#archive">#tallahassee</a>
+            <a href="#archive">#punk</a>
+          </div>
 
-    <main>
+          <div class="post-actions">
+            <span class="note-count">12,004 notes</span>
 
-        <!-- HOME SECTION -->
-        <section class="hero" id="home">
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
 
-            <div class="hero-texture"></div>
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
 
-            <div class="hero-content">
-
-                <img
-                    class="hero-logo"
-                    src="bite-marks-logo.JPG"
-                    alt="Bite Marks punk band logo"
-                >
-
-                <p class="hero-location">
-                    Tallahassee, Florida
-                </p>
-
-                <p class="hero-description">
-                    Punk with teeth
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a class="button button-red" href="#shows">
-                        Next Show
-                    </a>
-
-                    <a
-                        class="button button-outline"
-                        href="https://www.instagram.com/bitemarkstheband/?hl=en"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                    >
-                        Follow Us
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
+      </article>
 
 
-        <!-- SHOWS SECTION -->
-        <section class="shows-section" id="shows">
+      <!-- Shows text post -->
+      <article class="post text-post information-post" id="shows">
 
-            <div class="section-heading">
-                <p class="small-heading">Don't miss it</p>
-                <h2>Next Show</h2>
-            </div>
+        <div class="post-header">
+          <span class="blog-name">bitemarks</span>
+          <span class="post-type">text</span>
+        </div>
 
-            <article class="show-card">
+        <div class="text-post-content">
+          <h2>next show</h2>
 
-                <div class="show-date">
-                    <span class="show-month">TBA</span>
-                </div>
+          <p class="placeholder-copy">
+            new dates coming soon
+          </p>
 
-                <div class="show-information">
-                    <h3>Next Show Coming Soon</h3>
+          <p>see u at the next one</p>
+        </div>
 
-                    <p>
-                        Follow Bite Marks on Instagram for show announcements.
-                    </p>
-                </div>
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#shows">#shows</a>
+            <a href="#shows">#tallahassee</a>
+          </div>
 
-                <a
-                    class="button button-red"
-                    href="https://www.instagram.com/bitemarkstheband/?hl=en"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Check Instagram
-                </a>
+          <div class="post-actions">
+            <span class="note-count">247 notes</span>
 
-            </article>
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
 
-        </section>
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
 
-
-        <!-- MUSIC SECTION -->
-        <section class="music-section" id="music">
-
-            <div class="section-heading">
-                <p class="small-heading">Coming soon</p>
-                <h2>Music</h2>
-            </div>
-
-            <div class="music-card">
-
-                <div class="album-placeholder">
-                    EP ART<br>COMING SOON
-                </div>
-
-                <div class="music-information">
-                    <p class="small-heading">Upcoming Release</p>
-
-                    <h3>Our First EP</h3>
-
-                    <p>
-                        Bite Marks is working on its first EP. Spotify and
-                        YouTube links will appear here when the music is released.
-                    </p>
-
-                    <div class="music-buttons">
-                        <button class="button disabled-button" disabled>
-                            Spotify — Soon
-                        </button>
-
-                        <button class="button disabled-button" disabled>
-                            YouTube — Soon
-                        </button>
-                    </div>
-                </div>
-
-            </div>
-
-        </section>
+      </article>
 
 
-        <!-- MERCH SECTION -->
-        <section class="merch-section" id="merch">
+      <!-- Post 1 -->
+      <article class="post photo-post" id="post-1">
 
-            <div class="section-heading">
-                <p class="small-heading">Wear the damage</p>
-                <h2>Merch</h2>
-            </div>
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-1" class="post-permalink">post</a>
+        </div>
 
-            <div class="merch-grid">
+        <img
+          src="images/post-01-full-band.jpg"
+          alt="Bite Marks and friends standing together onstage"
+          class="post-image"
+          loading="lazy"
+        >
 
-                <article class="merch-card">
-                    <div class="merch-image-placeholder">
-                        SHIRT<br>COMING SOON
-                    </div>
+        <div class="post-caption">
+          <p>still ringing</p>
+        </div>
 
-                    <div class="merch-details">
-                        <h3>Bite Marks Shirt</h3>
-                        <p>Available soon.</p>
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#bitemarks</a>
+            <a href="#archive">#live</a>
+            <a href="#archive">#queerrock</a>
+          </div>
 
-                        <button class="button disabled-button" disabled>
-                            Coming Soon
-                        </button>
-                    </div>
-                </article>
+          <div class="post-actions">
+            <span class="note-count">2,083 notes</span>
 
-                <article class="merch-card">
-                    <div class="merch-image-placeholder">
-                        MORE MERCH<br>COMING SOON
-                    </div>
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
 
-                    <div class="merch-details">
-                        <h3>More Bite Marks Merch</h3>
-                        <p>More designs are on the way.</p>
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
 
-                        <button class="button disabled-button" disabled>
-                            Coming Soon
-                        </button>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
+      </article>
 
 
-        <!-- ABOUT SECTION -->
-        <section class="about-section" id="about">
+      <!-- Post 2 -->
+      <article class="post photo-post" id="post-2">
 
-            <div class="about-content">
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-2" class="post-permalink">post</a>
+        </div>
 
-                <p class="small-heading">Tallahassee punks</p>
+        <img
+          src="images/post-02-singer-pink.jpg"
+          alt="Bite Marks vocalist performing under pink stage lighting"
+          class="post-image"
+          loading="lazy"
+        >
 
-                <h2>About Bite Marks</h2>
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#bitemarks</a>
+            <a href="#archive">#tallahassee</a>
+          </div>
 
-                <p>
-                    All girl/enby queer rock band based in North Florida.
-                </p>
+          <div class="post-actions">
+            <span class="note-count">1,621 notes</span>
 
-                <p>
-                    More information about the band, its members,
-                    and sound will go here.
-                </p>
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
 
-                <p>
-                    For inquiries, please email us at bitemarkstheband@gmail.com                
-                </p>
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
 
-                <a
-                    class="button button-red"
-                    href="https://www.instagram.com/bitemarkstheband/?hl=en"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Follow on Instagram
-                </a>
+      </article>
 
-            </div>
 
-        </section>
+      <!-- Post 3 -->
+      <article class="post photo-post" id="post-3">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-3" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-03-band-laughing.jpg"
+          alt="Band members laughing together"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <div class="post-caption">
+          <p>see u at the next one</p>
+        </div>
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#friends</a>
+            <a href="#archive">#bitemarks</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">847 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 4 -->
+      <article class="post photo-post" id="post-4">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-4" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-04-drummer-red.jpg"
+          alt="Bite Marks drummer performing under red stage lighting"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <footer class="post-footer">
+          <div class="post-tags featured-tags">
+            <a href="#archive">#bitemarks</a>
+            <a href="#archive">#tallahassee</a>
+            <a href="#archive">#bark</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">593 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 5 -->
+      <article class="post photo-post" id="post-5">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-5" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-05-singer-motion.jpg"
+          alt="Bite Marks vocalist performing with a motion blur effect"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <div class="post-caption">
+          <p>scream</p>
+        </div>
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#live</a>
+            <a href="#archive">#punk</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">1,104 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 6 -->
+      <article class="post photo-post" id="post-6">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-6" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-06-bassist-motion.jpg"
+          alt="Bite Marks bassist performing with a light trail effect"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#showtime</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">386 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 7: merch -->
+      <article class="post photo-post merch-post" id="merch">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <span class="post-type">merch</span>
+        </div>
+
+        <img
+          src="images/post-07-merch.jpg"
+          alt="Folded Bite Marks shirts featuring the band logo"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <div class="post-caption">
+          <p>wear the bite</p>
+        </div>
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#merch">#merch</a>
+            <a href="#archive">#bitemarks</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">1,327 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 8 -->
+      <article class="post photo-post" id="post-8">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-8" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-08-shorts.jpg"
+          alt="Bite Marks logo printed on black shorts"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <div class="post-caption">
+          <p>coming soon</p>
+        </div>
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#merch">#merch</a>
+            <a href="#archive">#bite</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">214 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 9 -->
+      <article class="post photo-post" id="post-9">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-9" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-09-stage.jpg"
+          alt="Bite Marks performing together onstage"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <footer class="post-footer no-tags">
+          <div class="post-actions">
+            <span class="note-count">962 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 10 -->
+      <article class="post photo-post" id="post-10">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-10" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-10-guitarist.jpg"
+          alt="Bite Marks guitarist performing with a motion blur effect"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#northflorida</a>
+            <a href="#archive">#live</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">74 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 11 -->
+      <article class="post photo-post" id="post-11">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-11" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-11-drummer.jpg"
+          alt="Bite Marks drummer performing onstage"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <div class="post-caption">
+          <p>until next time</p>
+        </div>
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#punk</a>
+            <a href="#archive">#queerrock</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">1,887 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Post 12 -->
+      <article class="post photo-post" id="post-12">
+
+        <div class="post-header">
+          <span class="reblog-source">
+            <strong>bitemarks</strong> reblogged this
+          </span>
+          <a href="#post-12" class="post-permalink">post</a>
+        </div>
+
+        <img
+          src="images/post-12-stage-closeup.jpg"
+          alt="Bite Marks band members together during a live performance"
+          class="post-image"
+          loading="lazy"
+        >
+
+        <div class="post-caption">
+          <p>thank u</p>
+        </div>
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#archive">#bitemarks</a>
+            <a href="#archive">#tallahassee</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">3,412 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Music post -->
+      <article class="post audio-post" id="music">
+
+        <div class="post-header">
+          <span class="blog-name">bitemarks</span>
+          <span class="post-type">audio</span>
+        </div>
+
+        <div class="audio-player">
+
+          <div class="album-placeholder" aria-hidden="true">
+            ♫
+          </div>
+
+          <div class="audio-information">
+            <p class="track-name">new music</p>
+            <p class="artist-name">bite marks</p>
+            <p class="release-status">coming soon</p>
+          </div>
+
+          <button
+            class="play-button"
+            type="button"
+            aria-label="Music coming soon"
+            disabled
+          >
+            play
+          </button>
+
+        </div>
+
+        <div class="fake-waveform" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <footer class="post-footer">
+          <div class="post-tags">
+            <a href="#music">#music</a>
+            <a href="#archive">#bitemarks</a>
+          </div>
+
+          <div class="post-actions">
+            <span class="note-count">666 notes</span>
+
+            <button
+              class="reblog-button"
+              type="button"
+              aria-label="Reblog post"
+            >
+              <span aria-hidden="true">↻</span>
+              <span class="action-label">reblog</span>
+            </button>
+
+            <button
+              class="like-button"
+              type="button"
+              aria-label="Like post"
+            >
+              <span class="heart" aria-hidden="true">♡</span>
+              <span class="action-label">like</span>
+            </button>
+          </div>
+        </footer>
+
+      </article>
+
+
+      <!-- Archive -->
+      <section class="archive-section" id="archive">
+
+        <div class="archive-heading">
+          <h2>archive</h2>
+          <p>12 posts</p>
+        </div>
+
+        <div class="archive-grid">
+
+          <a href="#post-1">
+            <img
+              src="images/post-01-full-band.jpg"
+              alt="Open post 1"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-2">
+            <img
+              src="images/post-02-singer-pink.jpg"
+              alt="Open post 2"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-3">
+            <img
+              src="images/post-03-band-laughing.jpg"
+              alt="Open post 3"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-4">
+            <img
+              src="images/post-04-drummer-red.jpg"
+              alt="Open post 4"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-5">
+            <img
+              src="images/post-05-singer-motion.jpg"
+              alt="Open post 5"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-6">
+            <img
+              src="images/post-06-bassist-motion.jpg"
+              alt="Open post 6"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#merch">
+            <img
+              src="images/post-07-merch.jpg"
+              alt="Open merch post"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-8">
+            <img
+              src="images/post-08-shorts.jpg"
+              alt="Open post 8"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-9">
+            <img
+              src="images/post-09-stage.jpg"
+              alt="Open post 9"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-10">
+            <img
+              src="images/post-10-guitarist.jpg"
+              alt="Open post 10"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-11">
+            <img
+              src="images/post-11-drummer.jpg"
+              alt="Open post 11"
+              loading="lazy"
+            >
+          </a>
+
+          <a href="#post-12">
+            <img
+              src="images/post-12-stage-closeup.jpg"
+              alt="Open post 12"
+              loading="lazy"
+            >
+          </a>
+
+        </div>
+
+      </section>
+
+
+      <!-- Bottom pagination -->
+      <nav class="pagination" aria-label="Post navigation">
+        <span class="disabled-page">← newer</span>
+        <span class="page-number">page 1 of 1</span>
+        <span class="disabled-page">older →</span>
+      </nav>
+
+
+      <footer class="site-footer">
+        <p>bite marks</p>
+        <p>tallahassee punks</p>
+
+        <a href="mailto:bitemarkstheband@gmail.com">
+          bitemarkstheband@gmail.com
+        </a>
+      </footer>
 
     </main>
 
+  </div>
 
-    <!-- FOOTER -->
-    <footer class="site-footer">
 
-        <p>
-            © <span id="currentYear"></span> Bite Marks
-        </p>
-
-        <p>Tallahassee, Florida</p>
-
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 
 </body>
 </html>
